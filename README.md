@@ -1,0 +1,1 @@
+# solution-20-occupations--hacker-rank-sql
